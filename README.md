@@ -1,3 +1,5 @@
+![Modeling the Visual Cortex — Orientation Selectivity and Lateral Inhibition](figures/project_cover.png)
+
 # Modeling Orientation Selectivity in the Visual Cortex (V1)
 
 A computational neuroscience project investigating excitatory–inhibitory population dynamics, lateral inhibition, and orientation tuning using the Wilson–Cowan model.
