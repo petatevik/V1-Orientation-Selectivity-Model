@@ -84,12 +84,6 @@ The code cells were executed end-to-end locally and the original numerical resul
 
 The portfolio notebook corrects outdated Python metadata, inconsistent explanatory kernel widths, duplicate fixed-point results, and the width-statistic label while retaining the original model parameters and random seed. The report and slides retain their original scientific wording; interpret the recorded HWHM values using the clarification above.
 
-## Limitations and future work
-
-- One seeded synthetic stimulus and one parameter configuration do not establish general robustness or causal effects of lateral inhibition.
-- Extend evaluation with multiple random seeds, a control network, circular contiguous-peak width, convergence and parameter-sensitivity checks.
-- A future spatial-orientation model could extend the ring to a two-dimensional visual field. Biological fidelity would require independent validation.
-
 ## Reference
 
 H. R. Wilson and J. D. Cowan, “Excitatory and inhibitory interactions in localized populations of model neurons,” *Biophysical Journal*, 12(1), 1–24 (1972).
