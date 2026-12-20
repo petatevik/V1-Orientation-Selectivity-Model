@@ -8,6 +8,8 @@ A computational neuroscience project investigating excitatory–inhibitory popul
 
 This is a mathematical model of one aspect of early visual processing and a potential computational foundation for the longer-term Artificial Occipital Lobe (AOL) research concept. It is not a validated neural interface or a clinical device.
 
+**Technology stack:** Python · NumPy · Matplotlib · JupyterLab · Wilson–Cowan model · RK4
+
 ## Overview
 
 The project studies how a simplified network of orientation-selective cortical columns responds to a noisy, broad orientation stimulus. It combines nonlinear dynamical systems analysis with numerical simulation.
@@ -17,7 +19,9 @@ The project studies how a simplified network of orientation-selective cortical c
 - Integrate the 256-dimensional network state with a custom vectorized fourth-order Runge–Kutta (RK4) solver (400 steps, step size 0.05, final time 20).
 - Compare the normalized input and final excitatory response; visualize the network's spatiotemporal evolution.
 
-## Mathematical model
+## Approach
+
+### Mathematical model
 
 The single-column equations are
 
@@ -58,7 +62,7 @@ The network replaces the scalar couplings with matrices defined through periodic
 
 **Interpretation:** In this seeded synthetic experiment, the final response has a narrower above-threshold span. The original report calls this statistic HWHM, but the implementation measures half the distance between the first and last samples above the midrange threshold; it does not require a contiguous peak and does not account for periodic wrapping. It therefore should not be treated as a robust conventional HWHM measurement. There is no separate quantified noise-reduction or clinical result.
 
-## Reproduce locally
+## Getting started
 
 Requires Python 3.12 (the notebook code was run using Python 3.12.16, NumPy 2.3.5 and Matplotlib 3.10.8).
 
@@ -75,14 +79,16 @@ python -m jupyterlab
 
 Open [orientation_selectivity.ipynb](notebooks/orientation_selectivity.ipynb), select the Python environment, and run all cells in order. No external data download is required. The original synthetic random seed is fixed at 42. New plots are saved to the ignored `generated/` directory, preserving the submitted result images.
 
-The code cells were executed end-to-end locally and the original numerical results reproduced. The JupyterLab dependency installation itself was not tested in a fresh environment.
-
-## Project materials
+## Repository contents
 
 - [Notebook](notebooks/orientation_selectivity.ipynb) — model, equilibrium analysis, vectorized solver and simulation.
 - [Final report](docs/final_report.pdf) — original submitted report (public-sharing copy with instructor email removed).
 - [Presentation slides](docs/presentation_slides.pdf) — original final presentation (public-sharing copy with instructor email removed).
 - [Figures](figures/) — original phase portraits and sharpening experiment.
+
+## Notes
+
+The code cells were executed end-to-end locally and the original numerical results reproduced. The JupyterLab dependency installation itself was not tested in a fresh environment.
 
 The portfolio notebook corrects outdated Python metadata, inconsistent explanatory kernel widths, duplicate fixed-point results, and the width-statistic label while retaining the original model parameters and random seed. The report and slides retain their original scientific wording; interpret the recorded HWHM values using the clarification above.
 
